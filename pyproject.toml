@@ -7,7 +7,10 @@ authors = [
     { name = "roshanroy7", email = "roshanpalem@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "requests>=2.34.2",
+]
 
 [project.scripts]
 tenque = "tenque:main"
