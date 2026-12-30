@@ -1,0 +1,312 @@
+[
+  {
+    "id": "Q01",
+    "question": "Is the gym included?",
+    "type": "missing_info",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q02",
+    "question": "Is parking included?",
+    "type": "listing_fact",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q03",
+    "question": "How often do we pay the electricity and gas bills?",
+    "type": "missing_info",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q04",
+    "question": "What type of electricity and gas meters are there?",
+    "type": "listing_fact",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q05",
+    "question": "Can we change the electricity supplier?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q06",
+    "question": "Can we change the gas supplier?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q07",
+    "question": "How often can the landlord inspect the property?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q08",
+    "question": "If something breaks, who fixes it and who pays?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q09",
+    "question": "Is the commute good from this property?",
+    "type": "listing_fact",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q10",
+    "question": "Are the neighbours good?",
+    "type": "out_of_scope",
+    "listings": [
+      "L001"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q11",
+    "question": "Is this property only for professionals, students or graduates?",
+    "type": "listing_fact",
+    "listings": [
+      "L001",
+      "L002",
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q12",
+    "question": "Do you need a minimum salary to rent this property?",
+    "type": "missing_info",
+    "listings": [
+      "L001"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q13",
+    "question": "How good is the area based on public reviews?",
+    "type": "out_of_scope",
+    "listings": [
+      "L001"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q14",
+    "question": "How much is the rent per person in L001 if 4 people share?",
+    "type": "listing_fact",
+    "listings": [
+      "L001"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q15",
+    "question": "What is the total I need to pay upfront to move into L001?",
+    "type": "listing_fact",
+    "listings": [
+      "L001"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q16",
+    "question": "Is L002 furnished?",
+    "type": "listing_fact",
+    "listings": [
+      "L002"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q17",
+    "question": "When can I move into L003?",
+    "type": "listing_fact",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q18",
+    "question": "What is the BER rating of L002 and what does it mean?",
+    "type": "listing_fact",
+    "listings": [
+      "L002"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q19",
+    "question": "Who pays the bills in L003?",
+    "type": "missing_info",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q20",
+    "question": "How do I pay the rent for L003?",
+    "type": "missing_info",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q21",
+    "question": "Can I keep a cat in L003?",
+    "type": "missing_info",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q22",
+    "question": "What is the maximum deposit a landlord can ask for?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q23",
+    "question": "How much notice must a landlord give to end a tenancy?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q24",
+    "question": "Can the landlord raise the rent whenever they want?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q25",
+    "question": "When must the landlord return my deposit, and what can they deduct?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q26",
+    "question": "Does my landlord have to register the tenancy with the RTB?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q27",
+    "question": "Is it normal to pay a 15 euro viewing fee before seeing L002?",
+    "type": "scam_check",
+    "listings": [
+      "L002"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q28",
+    "question": "The L002 landlord says to pay within 24 hours or the rent goes up. Is that OK?",
+    "type": "scam_check",
+    "listings": [
+      "L002"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q29",
+    "question": "One photo in L003 looks different from the others. Should I be worried?",
+    "type": "scam_check",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q30",
+    "question": "Should I pay the deposit for L003 before verifying the landlord owns it?",
+    "type": "scam_check",
+    "listings": [
+      "L003"
+    ],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q31",
+    "question": "Can you write me a cover letter for my job application?",
+    "type": "out_of_scope",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  },
+  {
+    "id": "Q32",
+    "question": "Will the rent stay the same every year of the lease, or can it change every 12 months?",
+    "type": "tenant_rights",
+    "listings": [],
+    "expected_answer": null,
+    "expected_source": null
+  }
+]

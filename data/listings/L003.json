@@ -19,16 +19,30 @@
   "parking": null,
   "available_from": "2027-03-01",
   "minimum_lease_months": 12,
-  "viewing_options": ["in person"],
+  "viewing_options": [
+    "in person"
+  ],
   "viewing_fee": 0,
   "payment_before_viewing": false,
   "ber_rating": "C2",
   "rtb_registration": null,
   "owner_verified": null,
   "photos": [
-    {"file": "living_room.jpg", "caption": "living room, wooden floor, white walls, bay window"},
-    {"file": "kitchen.jpg", "caption": "kitchen, wooden floor, white walls"},
-    {"file": "bedroom_1.jpg", "caption": "bedroom, grey carpet, modern sliding window, city skyline view from a high floor"}
+    {
+      "file": "living_room.jpg",
+      "caption": "living room, wooden floor, white walls, bay window"
+    },
+    {
+      "file": "kitchen.jpg",
+      "caption": "kitchen, wooden floor, white walls"
+    },
+    {
+      "file": "bedroom_1.jpg",
+      "caption": "bedroom, grey carpet, modern sliding window, city skyline view from a high floor"
+    }
   ],
+  "amenities": null,
+  "energy_meters": null,
+  "suitable_for": null,
   "description_original": "Lovely three-bed family home in Dundrum, close to the Luas and Dundrum Town Centre. Fully furnished. Contact me for more details."
 }

@@ -12,14 +12,33 @@
   "deposit": 2600,
   "advance_rent": 2600,
   "bills_included": [],
-  "bills_not_included": ["wifi", "gas", "electricity"],
+  "bills_not_included": [
+    "wifi",
+    "gas",
+    "electricity"
+  ],
   "furnished": true,
   "pets_allowed": true,
   "parking": true,
   "available_from": "2027-01-15",
   "minimum_lease_months": 12,
-  "viewing_options": ["in person", "video call", "someone viewing on your behalf"],
+  "viewing_options": [
+    "in person",
+    "video call",
+    "someone viewing on your behalf"
+  ],
   "payment_before_viewing": false,
   "ber_rating": "B2",
+  "amenities": [
+    "lift",
+    "bike storage"
+  ],
+  "energy_meters": {
+    "electricity": "smart meter, bill-pay",
+    "gas": "bill-pay"
+  },
+  "suitable_for": [
+    "anyone"
+  ],
   "description_original": "A nice two-bedroom apartment, fully furnished with everything you need. Very close to Dunnes Stores, Starbucks and Pizza Hut, and very easy to commute: 5 minutes' walk to the Luas station and 2 minutes' walk to the bus stop. Near Bank of Ireland and several car showrooms."
 }
