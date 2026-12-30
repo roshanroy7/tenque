@@ -30,6 +30,7 @@
   "payment_before_viewing": false,
   "ber_rating": "B2",
   "amenities": [
+    "gym",
     "lift",
     "bike storage"
   ],

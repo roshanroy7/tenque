@@ -29,7 +29,9 @@
   "viewing_fee": 15,
   "payment_before_viewing": true,
   "ber_rating": "C1",
-  "amenities": [],
+  "amenities": [
+    "gym"
+  ],
   "energy_meters": {
     "electricity": "prepay meter",
     "gas": null

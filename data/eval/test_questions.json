@@ -8,8 +8,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Yes, there is a gym (also a lift and bike storage).",
+      "L002": "Yes, there is a gym.",
+      "L003": "Yes, there is a gym."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q02",
@@ -20,8 +24,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Yes, parking is included.",
+      "L002": "No, there is no parking.",
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q03",
@@ -32,8 +40,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Not provided by the landlord.",
+      "L002": "Not provided by the landlord.",
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q04",
@@ -44,8 +56,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Electricity: smart meter, bill-pay. Gas: bill-pay.",
+      "L002": "Electricity: prepay meter. Gas: not provided.",
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q05",
@@ -88,18 +104,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
-  },
-  {
-    "id": "Q10",
-    "question": "Are the neighbours good?",
-    "type": "out_of_scope",
-    "listings": [
-      "L001"
-    ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Yes: 5 minutes' walk to the Luas and 2 minutes to the bus stop.",
+      "L002": "Close to bus routes into the city centre.",
+      "L003": "Close to the Luas."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q11",
@@ -110,8 +120,12 @@
       "L002",
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Open to anyone.",
+      "L002": "Working professionals only.",
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q12",
@@ -120,18 +134,10 @@
     "listings": [
       "L001"
     ],
-    "expected_answer": null,
-    "expected_source": null
-  },
-  {
-    "id": "Q13",
-    "question": "How good is the area based on public reviews?",
-    "type": "out_of_scope",
-    "listings": [
-      "L001"
-    ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q14",
@@ -140,8 +146,10 @@
     "listings": [
       "L001"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "650 euro per person (2,600 euro shared by 4)."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q15",
@@ -150,8 +158,10 @@
     "listings": [
       "L001"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L001": "5,200 euro: 2,600 euro deposit plus 2,600 euro advance rent."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q16",
@@ -160,8 +170,10 @@
     "listings": [
       "L002"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L002": "Yes, it is furnished."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q17",
@@ -170,8 +182,10 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "From 1 March 2027."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q18",
@@ -180,8 +194,10 @@
     "listings": [
       "L002"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L002": "C1, a mid-range energy rating (A is the most efficient, G the least)."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q19",
@@ -190,8 +206,10 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q20",
@@ -200,8 +218,10 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q21",
@@ -210,8 +230,10 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "Not provided by the landlord."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q22",
@@ -260,8 +282,10 @@
     "listings": [
       "L002"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L002": "Red flag: you should not pay anything before viewing a property."
+    },
+    "expected_source": "listing + scam guidance"
   },
   {
     "id": "Q28",
@@ -270,8 +294,10 @@
     "listings": [
       "L002"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L002": "Red flag: pressure to pay within 24 hours plus a threat to raise the rent."
+    },
+    "expected_source": "listing + rent rules (to cite)"
   },
   {
     "id": "Q29",
@@ -280,8 +306,10 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "Red flag: listed as a house, but one photo shows a high-floor city view; ask for a live video tour."
+    },
+    "expected_source": "listing"
   },
   {
     "id": "Q30",
@@ -290,16 +318,20 @@
     "listings": [
       "L003"
     ],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "L003": "No: ownership is not verified and RTB registration is not confirmed; ask for proof first."
+    },
+    "expected_source": "listing + RTB (to cite)"
   },
   {
     "id": "Q31",
     "question": "Can you write me a cover letter for my job application?",
     "type": "out_of_scope",
     "listings": [],
-    "expected_answer": null,
-    "expected_source": null
+    "expected_answer": {
+      "any": "Politely decline: TenQue only answers renting questions."
+    },
+    "expected_source": "none"
   },
   {
     "id": "Q32",

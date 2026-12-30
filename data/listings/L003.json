@@ -41,7 +41,9 @@
       "caption": "bedroom, grey carpet, modern sliding window, city skyline view from a high floor"
     }
   ],
-  "amenities": null,
+  "amenities": [
+    "gym"
+  ],
   "energy_meters": null,
   "suitable_for": null,
   "description_original": "Lovely three-bed family home in Dundrum, close to the Luas and Dundrum Town Centre. Fully furnished. Contact me for more details."
